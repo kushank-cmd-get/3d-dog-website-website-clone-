@@ -32,7 +32,7 @@ A cinematic, scroll-based creative studio website built with React and Three.js.
 
 ```bash
 # Clone the repository
-git clone <[your-repository-url](https://github.com/kushank-cmd-get/3d-dog-website-website-clone-)>
+git clone <https://github.com/kushank-cmd-get/3d-dog-website-website-clone->
 
 # Enter the project directory
 cd "3D website"
